@@ -15,6 +15,7 @@ First, the Number of threads to be used have to be define using the setthreadnum
 Then select the arithmetic operation and create the two vectors. 
 
 Example of sum operation:
+
 `vectorsum 1 6 25 33 123 44 99 75 21 45 | 98 203 82 93 3 4 12 77 333 105`
 
 ### Video Tutorial
