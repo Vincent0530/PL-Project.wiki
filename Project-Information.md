@@ -13,4 +13,10 @@ First, the Number of threads to be used have to be define using the setNumThread
  
 Then select the arithmetic operation and create the two vectors. 
 
-`vectorsum 1 6 25 33 123 44 99 75 21 45 | 98 203 82 93 3 4 12 77 333 105`  
+`vectorsum 1 6 25 33 123 44 99 75 21 45 | 98 203 82 93 3 4 12 77 333 105`
+
+### Video Tutorial
+You can watch a video tutorial on how to use Parashell by clicking   [here](https://www.youtube.com/watch?v=HrOXDp7adH4&feature=youtu.be)
+
+### Final Report
+You can access the final report by clicking [here](https://drive.google.com/open?id=1boV8m8_v5A58U-WuQ8xtcqVab0lxDxj95G7ZQzsKdqQ)
