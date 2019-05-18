@@ -8,9 +8,9 @@ Executing multiple process in parallel can make big programs to execute faster. 
 Parashell is a programming language design to facilitate the visualization of parallel programming for people that is starting to learn about parallel programming. This language lets the user perform arithmetic operations with vectors in parallel by letting the user create multiple threads.
 
 ### Code example
-First, the Number of threads to be used have to be define using the setNumThread function.
+First, the Number of threads to be used have to be define using the setthreadnum function.
 
-`setThreadNum 2`
+`setthreadnum 2`
  
 Then select the arithmetic operation and create the two vectors. 
 
